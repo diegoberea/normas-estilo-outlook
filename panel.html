@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Normas de estilo</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <script src="listas.js"></script>
+  <script src="motor.js"></script>
+  <script src="panel.js"></script>
+  <style>
+    body { font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; font-size: 13px; margin: 12px; color: #1f1f1f; }
+    h1 { font-size: 15px; margin: 0 0 8px; }
+    .veredicto { padding: 8px 10px; border-radius: 4px; margin-bottom: 8px; }
+    .limpio { background: #e6f4ea; } .avisos { background: #fff4ce; } .revisar { background: #fde7e9; }
+    .puntos { font-size: 22px; font-weight: 600; margin-right: 8px; }
+    .meta, .nota { color: #605e5c; font-size: 12px; }
+    ul { list-style: none; padding: 0; margin: 8px 0; }
+    li { border-top: 1px solid #edebe9; padding: 6px 0; }
+    .cod { display: inline-block; min-width: 30px; font-weight: 600; }
+    .prohibicion .cod { color: #a4262c; } .aviso .cod { color: #8a6d00; } .variedad .cod { color: #005a9e; }
+    .texto { font-family: Consolas, Menlo, monospace; font-size: 12px; background: #f3f2f1; padding: 0 3px; }
+    .alt { color: #605e5c; }
+    label { display: block; margin: 6px 0; }
+    button { margin-top: 4px; padding: 4px 10px; }
+  </style>
+</head>
+<body>
+  <h1>Normas de estilo</h1>
+  <div id="veredicto" class="veredicto">Cargando.</div>
+  <div id="meta" class="meta"></div>
+  <label><input type="checkbox" id="portugal"> Texto para Portugal</label>
+  <button id="revisar" type="button">Revisar de nuevo</button>
+  <ul id="lista"></ul>
+  <p class="nota">El análisis se hace en este equipo y el texto no se envía a ningún servicio. Compara con patrones fijos: puede marcar un uso correcto y no detecta un texto genérico. La puntuación es orientativa. En los correos recibidos, las señales no prueban que el texto lo haya escrito una IA.</p>
+</body>
+</html>
